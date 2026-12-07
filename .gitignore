@@ -130,7 +130,11 @@ Desktop.ini
 *.swo
 *~
 
-# Local AI coding agent settings (shared instructions stay tracked)
+# Local AI coding agent files (kept local only, not committed)
+AGENTS.md
+CLAUDE.md
+CURRICULUM.md
+PROGRESS.md
 .claude/settings.local.json
 CLAUDE.local.md
 .codex/local/
@@ -148,9 +152,6 @@ terraform.tfvars
 terraform.tfvars.json
 
 # Keep these in Git when present:
-AGENTS.md
-CURRICULUM.md
-PROGRESS.md
 # .env.example, Dockerfile, compose.yaml, .github/workflows/
 # pyproject.toml, uv.lock, poetry.lock, requirements*.txt
 # package.json, package-lock.json, pnpm-lock.yaml, yarn.lock
